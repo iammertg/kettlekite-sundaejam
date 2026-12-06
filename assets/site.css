@@ -6,6 +6,7 @@
 html { scrollbar-color: var(--ivory-3) var(--bg); -webkit-tap-highlight-color: transparent; }
 ::selection { background: color-mix(in srgb, var(--accent) 38%, transparent); color: var(--ivory); }
 a, button { touch-action: manipulation; }
+[id] { scroll-margin-top: 5.5rem; } /* a heading opened from a link (#crashes, #how) lands below the fixed top bar, not under it */
 .quiet, .foot { color: rgba(244, 235, 221, 0.58); } /* 4.5:1 on every game's ground (0.5 fell just short on Vanity's) */
 
 /* Skip link: out of sight until a keyboard reaches it */
