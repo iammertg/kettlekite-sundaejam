@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sundae Jam</title>
-<meta name="description" content="Clear the counter, serve the sundaes: a dessert puzzle for iPhone, by Kettlekite. Free on the App Store.">
+<title>Sundae Jam: Ice Cream Puzzle</title>
+<meta name="description" content="Tap a dessert and it slides off a packed counter into its glass. An ice cream puzzle for iPhone with 1,000 levels, by Kettlekite. Free on the App Store.">
 <meta name="apple-itunes-app" content="app-id=6824275538">
 <meta name="theme-color" content="#0b1716">
 <link rel="canonical" href="https://sundaejam.kettlekite.com/">
@@ -12,8 +12,11 @@
 <meta property="og:url" content="https://sundaejam.kettlekite.com/">
 <meta property="og:site_name" content="Kettlekite">
 <meta property="og:title" content="Sundae Jam">
-<meta property="og:description" content="Clear the counter, serve the sundaes: a dessert puzzle for iPhone. Free on the App Store.">
-<meta property="og:image" content="https://sundaejam.kettlekite.com/assets/media/og.jpg">
+<meta property="og:description" content="Tap a dessert and it slides off a packed counter into its glass. An ice cream puzzle for iPhone, free on the App Store.">
+<meta property="og:image" content="https://sundaejam.kettlekite.com/assets/media/og-parlour.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A packed counter of desserts in a window on Sundae Jam's pink and cream parlour wall, with a sundae and scoops in front.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
@@ -23,22 +26,32 @@
 <link rel="stylesheet" href="/assets/game.css">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/site.css?v=334220c0">
+<style>
+/* This page only: the store screenshots stand in the strip as they are on the App Store, with no handset round them,
+   and the later tricks share one card across both columns. */
+.strip.store figure { padding: 0; background: none; border-radius: 28px; overflow: hidden; }
+.strip.store img { border-radius: 0; }
+.trick.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; }
+.trick.wide img { aspect-ratio: 4 / 3; height: 100%; }
+.trick.wide div { padding: clamp(1.4rem, 3vw, 2.6rem); }
+@media (max-width: 860px) { .trick.wide { grid-template-columns: 1fr; } }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": ["VideoGame", "MobileApplication"],
   "name": "Sundae Jam: Dessert Sort",
   "alternateName": "Sundae Jam",
-  "description": "Clear the counter, serve the sundaes: a dessert puzzle for iPhone.",
+  "description": "Tap a dessert and it slides off a packed counter into its glass: an ice cream puzzle for iPhone with 1,000 levels.",
   "url": "https://sundaejam.kettlekite.com/",
-  "image": "https://sundaejam.kettlekite.com/assets/media/og.jpg",
+  "image": "https://sundaejam.kettlekite.com/assets/media/og-parlour.jpg",
   "applicationCategory": "GameApplication",
   "genre": ["Puzzle", "Casual"],
   "gamePlatform": "iPhone",
   "operatingSystem": "iOS 15.0 or later",
   "contentRating": "4+",
   "datePublished": "2026-11-12",
-  "softwareVersion": "1.1.0",
+  "softwareVersion": "1.2.3",
   "installUrl": "https://apps.apple.com/app/id6824275538",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apps.apple.com/app/id6824275538" },
   "publisher": { "@type": "Organization", "name": "Kettlekite", "url": "https://kettlekite.com" }
@@ -75,7 +88,7 @@
     <div class="g-copy wrap">
       <div>
         <p class="g-lede">Clear the counter. Serve the sundaes.</p>
-        <p class="g-sub">A free dessert puzzle for iPhone.</p>
+        <p class="g-sub">A free ice cream puzzle for iPhone.</p>
       </div>
       <div class="g-cta">
         <div class="actions"><a class="store-badge" href="https://apps.apple.com/app/id6824275538"><img src="/assets/app-store-badge.svg" width="144" height="48" alt="Download Sundae Jam on the App Store"></a></div>
@@ -88,32 +101,34 @@
   <section class="g-section wrap" id="how" aria-labelledby="how-title">
     <div class="g-head rise">
       <h2 id="how-title">How it plays</h2>
-      <p>Read the counter, then tap. No timers: play at your own pace.</p>
+      <p>Read the counter, then tap. Some counters hold over a hundred desserts.</p>
     </div>
     <ol class="beats">
-      <li class="beat rise" style="--tilt:-2deg"><div class="shot"><img src="/assets/media/tap.jpg" alt="Level 18: a counter of scoops with arrows, the hint Tap a dessert to scoop it out." loading="lazy"></div>
+      <li class="beat rise" style="--tilt:-2deg"><div class="shot"><img src="/assets/media/play/tap.webp" width="660" height="1434" alt="Level 18 on the parlour's marble counter: scoops and wafer rolls with arrows, and the hint Tap a dessert to scoop it out." loading="lazy"></div>
         <h3>Tap a dessert</h3><p>Every dessert has an arrow. If its way is clear, it slides off the counter into the glass that wants its flavour.</p></li>
-      <li class="beat rise" style="--tilt:1.5deg"><div class="shot"><img src="/assets/media/tray.jpg" alt="Level 38 with two bananas waiting in the prep tray." loading="lazy"></div>
+      <li class="beat rise" style="--tilt:1.5deg"><div class="shot"><img src="/assets/media/play/tray.webp" width="660" height="1434" alt="Level 38 with two bananas waiting in the prep tray." loading="lazy"></div>
         <h3>Use the tray</h3><p>Desserts no glass wants yet wait in a five-place prep tray. A tap on a blocked dessert costs a heart.</p></li>
-      <li class="beat rise" style="--tilt:-1deg"><div class="shot"><img src="/assets/media/win.jpg" alt="Victory screen with three stars and the gems earned." loading="lazy"></div>
+      <li class="beat rise" style="--tilt:-1deg"><div class="shot"><img src="/assets/media/play/win.webp" width="660" height="1434" alt="Victory at level 50: the counter is clear, the served desserts stand in a row and the gems earned show under them." loading="lazy"></div>
         <h3>Serve them all</h3><p>Fill every glass and the counter is clear. Wins on the first try grow your Sundae Streak.</p></li>
     </ol>
   </section>
 
   <section class="g-section wrap" id="tricks" aria-labelledby="tricks-title">
     <div class="g-head rise">
-      <h2 id="tricks-title">Four tricks on the counter.</h2>
+      <h2 id="tricks-title">Eight tricks on the counter.</h2>
       <p>They arrive one at a time, each on a dessert you can reach long before you need it, so every one changes a decision.</p>
     </div>
     <div class="tricks">
-      <article class="trick rise"><img src="/assets/media/mech-frozen.jpg" alt="Two desserts in blocks of ice marked 15 and 3." loading="lazy">
+      <article class="trick rise"><img src="/assets/media/tricks/frozen.webp" width="1000" height="1000" alt="Level 22: two desserts in blocks of ice marked 15 and 3." loading="lazy">
         <div><h3>Frozen desserts</h3><p>Ice holds a dessert in place. It thaws as others leave the counter: the number counts down to zero.</p></div></article>
-      <article class="trick rise"><img src="/assets/media/mech-twins.jpg" alt="A pair of cherries on one stem, each on a swirl of cream." loading="lazy">
+      <article class="trick rise"><img src="/assets/media/tricks/twins.webp" width="1000" height="1000" alt="Level 27: a pair of cherries on one stem, on a swirl of cream at the top of the counter." loading="lazy">
         <div><h3>Twin cherries</h3><p>Two cherries on one stem need two places at once, so plan room for both.</p></div></article>
-      <article class="trick rise"><img src="/assets/media/mech-padlock.jpg" alt="A padlocked dessert among scoops and a banana." loading="lazy">
+      <article class="trick rise"><img src="/assets/media/tricks/padlock.webp" width="1000" height="1000" alt="Level 33: a padlocked dessert at the bottom left, and its key on an orange scoop at the top right." loading="lazy">
         <div><h3>Key and padlock</h3><p>A padlocked dessert opens only when its key dessert has left the counter.</p></div></article>
-      <article class="trick rise"><img src="/assets/media/mech-turntable.jpg" alt="Desserts standing on a round turntable in the counter." loading="lazy">
+      <article class="trick rise"><img src="/assets/media/tricks/turntable.webp" width="1000" height="1000" alt="Level 38: two desserts on a turntable, their arrows pointing right." loading="lazy">
         <div><h3>Turntables</h3><p>Tap a blocked dessert on a turntable and the table turns instead, for a move, until its way out lines up.</p></div></article>
+      <article class="trick wide rise"><img src="/assets/media/tricks/melt.webp" width="960" height="720" alt="Level 801: a melting orange scoop marked 1, in the middle of a packed counter." loading="lazy">
+        <div><h3>From level 401</h3><p>Dispensers drop in a new dessert when one leaves. Chocolate shells crack when you serve their flavour. Rush orders want their gold glass filled before the count runs out. And a melting scoop drips a little more with every tap: get it out before it melts.</p></div></article>
     </div>
     <div class="orders rise" aria-hidden="true">
       <img src="/assets/media/desserts/scoop_vanilla.webp" alt="" loading="lazy">
@@ -131,16 +146,16 @@
     <div class="wrap">
       <div class="g-head rise">
         <h2 id="levels-title">A thousand levels.</h2>
-        <p>With hard and super-hard ones, boosters, a daily gift and a journey to climb. Every level is checked solvable before it ships.</p>
+        <p>Hard and Super Hard levels say so, and every level can be solved. Boosters help on tricky counters, and a daily gift, Scoop Sprint races, Fudge Falls and the Sundae Pass hand out prizes.</p>
       </div>
     </div>
-    <div class="strip" role="group" aria-label="Screens from across the game">
-      <figure><img src="/assets/media/l038.jpg" alt="Level 38." loading="lazy"></figure>
-      <figure><img src="/assets/media/home.jpg" alt="The journey map at level 64." loading="lazy"></figure>
-      <figure><img src="/assets/media/l198.jpg" alt="Level 198, a tall counter." loading="lazy"></figure>
-      <figure><img src="/assets/media/tap.jpg" alt="Level 18." loading="lazy"></figure>
-      <figure><img src="/assets/media/win.jpg" alt="Victory at level 50." loading="lazy"></figure>
-      <figure><img src="/assets/media/tray.jpg" alt="Level 38 with the prep tray in use." loading="lazy"></figure>
+    <div class="strip store" role="group" aria-label="The screenshots on the App Store">
+      <figure><img src="/assets/media/store/01-dense.webp" width="660" height="1434" alt="100+ desserts on one counter. Tap one and it slides to its glass: level 198, packed with waffles, scoops and wafer rolls." loading="lazy"></figure>
+      <figure><img src="/assets/media/store/02-melt.webp" width="660" height="1434" alt="Get it out before it melts. 1,000 levels with melting scoops: a melting scoop marked 1, shown again close up below the counter." loading="lazy"></figure>
+      <figure><img src="/assets/media/store/03-serve.webp" width="660" height="1434" alt="Serve the perfect sundae. Each glass wants its own flavour: scoops going into their glasses under the counter." loading="lazy"></figure>
+      <figure><img src="/assets/media/store/05-boosters.webp" width="660" height="1434" alt="A little help for tricky counters: the Spoon, Blender and Smoothie boosters under a counter." loading="lazy"></figure>
+      <figure><img src="/assets/media/store/06-sprint.webp" width="660" height="1434" alt="Win the Scoop Sprint. Fill your glass first to win prizes: the race card with five players and the first prize." loading="lazy"></figure>
+      <figure><img src="/assets/media/store/07-home.webp" width="660" height="1434" alt="Daily gifts and events: the journey map at level 64, with Scoop Sprint, Fudge Falls and the Sundae Pass on its sides." loading="lazy"></figure>
     </div>
   </section>
 
@@ -148,7 +163,7 @@
     <div class="calm rise">
       <h2 id="calm-title">Nothing to sign up for.</h2>
       <div>
-        <p>No account, no ads and no tracking. Your progress stays on your iPhone. Purchases go through the App Store, where Screen Time and Ask to Buy can limit them.</p>
+        <p>No account: your progress stays on your iPhone. Ads keep the game free. You choose when to watch one for a reward, and short breaks come only between won levels, from level 20. Purchases go through the App Store, where Screen Time and Ask to Buy can limit them.</p>
         <p><a href="/privacy">Read the privacy policy</a></p>
       </div>
     </div>
